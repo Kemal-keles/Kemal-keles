@@ -8,7 +8,7 @@ Kurumsal ağ ve güvenlik projelerinde ihtiyaç analizi, tasarım, devreye alma 
 
 ### Çalışma alanları
 
-| | |
+| Alan | Konular |
 |---|---|
 | **Ağ güvenliği** | Zone tabanlı politika tasarımı, NAT, IPsec ve SSL VPN, IPS, HA, DDoS azaltma, WAF, NAC |
 | **Switching ve routing** | VLAN, STP, stack ve M-LAG, OSPF, BGP, VXLAN/EVPN |
