@@ -1,37 +1,32 @@
-<div align="center">
+# Kemal Keleş
 
-# Merhaba
+**Network & Security Engineer**
 
-Teknik çizimleri kurulum ve lisans derdi olmadan açabilmek için **Euclid**'i geliştiriyorum.
+Kurumsal ağ ve güvenlik projelerinde ihtiyaç analizi, tasarım, devreye alma ve arıza çözümü üzerinde çalışıyorum. Ağırlıklı olarak Huawei ve Fortinet; switching, routing, firewall ve kampüs ağları.
 
-[**Euclid'i dene**](https://kemal-keles.github.io/euclid/) &nbsp;·&nbsp; [Kaynak kod](https://github.com/Kemal-keles/euclid) &nbsp;·&nbsp; [Yol haritası](https://github.com/Kemal-keles/euclid/issues)
+[firewallcat.com](https://firewallcat.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/kemal-keles/)
 
-<a href="https://kemal-keles.github.io/euclid/">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kemal-keles/euclid/main/docs/ekran-acik.png">
-    <img src="https://raw.githubusercontent.com/Kemal-keles/euclid/main/docs/ekran-koyu.png" width="760" alt="Euclid'de açık bir kat planı: sağda katman listesi, salonun üzerinde alan ölçümü">
-  </picture>
-</a>
+### Çalışma alanları
 
-</div>
+| | |
+|---|---|
+| **Ağ güvenliği** | Zone tabanlı politika tasarımı, NAT, IPsec ve SSL VPN, IPS, HA, DDoS azaltma, WAF, NAC |
+| **Switching ve routing** | VLAN, STP, stack ve M-LAG, OSPF, BGP, VXLAN/EVPN |
+| **Kablosuz ağlar** | RF planlama, roaming (802.11k/v/r), 802.1X ve RADIUS |
+| **Sistem ve otomasyon** | Linux ağ servisleri, tcpdump ile paket analizi, Python, Ansible |
+| **Lab** | eNSP, EVE-NG, GNS3 |
 
-### Euclid
+### Sertifikalar
 
-Tarayıcıda çalışan, ücretsiz ve açık kaynaklı DWG/DXF görüntüleyici.
+Cisco CCNA · Huawei HCSA · Fortinet NSE 3
 
-- Kurulum ve hesap gerekmez, internetsiz de çalışır.
-- Çizim bilgisayarınızdan çıkmaz.
-- Mesafe ve alan ölçer, çizimdeki yazılarda arar, PNG ve PDF verir.
-- Türkçe ve İngilizce.
+Hazırlandığım sınav: FCP – FortiGate Administrator
 
-### Sırada ne var
+### Projeler
 
-- [İki çizim sürümünü karşılaştırma](https://github.com/Kemal-keles/euclid/issues/9)
-- [Ölçekli yazdırma](https://github.com/Kemal-keles/euclid/issues/11)
-- [Çizime not ve ok ekleme](https://github.com/Kemal-keles/euclid/issues/10)
-
-Bir sorun görürseniz ya da bir öneriniz varsa [buradan yazabilirsiniz](https://github.com/Kemal-keles/euclid/issues/new/choose).
+- **[FirewallCat](https://firewallcat.com)**: Ağ ve güvenlik üzerine, resmî kaynağa dayalı Türkçe teknik rehberler.
+- **[Euclid](https://github.com/Kemal-keles/euclid)**: Şartname ve proje eklerindeki DWG/DXF çizimlerini tarayıcıda açan, açık kaynaklı görüntüleyici.
 
 ---
 
-**English:** I build [Euclid](https://kemal-keles.github.io/euclid/), a free, open-source DWG/DXF viewer that runs in your browser. No installation, works offline, and your drawings never leave your computer. See the [English README](https://github.com/Kemal-keles/euclid/blob/main/README.en.md).
+**English:** Network & Security Engineer working on enterprise network and security projects, from requirements and design to deployment and troubleshooting. Mainly Huawei and Fortinet: switching, routing, firewalls and campus networks. I write Turkish technical guides at [firewallcat.com](https://firewallcat.com) and build [Euclid](https://github.com/Kemal-keles/euclid), an open-source DWG/DXF viewer for the browser.
